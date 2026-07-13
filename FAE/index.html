@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+    <title>Organigramme FAE</title>
+    <link rel="stylesheet" href="styles.css"> <!-- CORRECTION IMPORTANTE -->
+</head>
+<body>
+<div class="page-shell">
+<header class="header">
+    <img src="logo.fae.png" alt="Logo FAE" class="logo">
+    <h1>Organigramme FAE</h1>
+    <div class="header-actions">
+        <a href="../index.html" class="retour">Retour au menu</a>
+    </div>
+</header>
+
+<main class="org">
+
+   
+    <div class="level">
+
+        <div class="node">
+            <h2>Alfortville</h2>
+            <button class="toggle" data-target="alfortville">Afficher</button>
+        </div>
+
+        <div class="node">
+            <h2>Noisy-le-Grand</h2>
+            <button class="toggle" data-target="noisy">Afficher</button>
+        </div>
+
+    </div>
+
+   
+    <div id="alfortville" class="details hidden">
+
+        <div class="branch"></div>
+
+        <div class="sub-level">
+            <div class="sub-node">
+                <h4>Direction</h4>
+                <p>Adam – Bilel</p>
+            </div>
+
+            <div class="sub-node">
+                <h4>Secrétariat</h4>
+                <p>Sanaa – Océane – Nibel</p>
+            </div>
+
+            <div class="sub-node">
+                <h4>Technico-commercial</h4>
+                <p>Bad</p>
+            </div>
+
+            <div class="sub-node">
+                <h4>Webmaster</h4>
+                <p>Daoud</p>
+            </div>
+        </div>
+
+        <div class="branch"></div>
+
+        <div class="sub-level">
+            <div class="sub-node">
+                <h4>Atelier</h4>
+                <p>Raffaëll – Chef d’atelier</p>
+                <p>Gahell – Magasinier</p>
+            </div>
+
+            <div class="sub-node">
+                <h4>Chantier</h4>
+                <p>Samuel – Chargé d’affaires CVC</p>
+                <p>+ 5 employés polyvalents</p>
+            </div>
+        </div>
+
+    </div>
+
+   
+    <div id="noisy" class="details hidden">
+
+        <div class="branch"></div>
+
+        <div class="sub-level">
+            <div class="sub-node">
+                <h4>Usine de Fabrication</h4>
+                <p>Zak – Magasinier</p>
+                <p>Denis – Magasinier</p>
+            </div>
+        </div>
+
+    </div>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
